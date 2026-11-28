@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979870552089",
+    "restype": "watchface",
+    "name": "Fitbit Edge Modular5",
+    "description": "参考Google最新手环Fitbit Edge制作的表盘\n支持点击时间胶囊切换颜色",
+    "preview": [
+      "media/preview-1.png",
+      "media/preview-2.png",
+      "media/preview-3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "fuyouzzzz",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.10.0",
+      "file_name": "downloads/fitbit-modular5-lua.bin",
+      "versionCode": 2560
+    },
+    "xmb10nfc": {
+      "version": "0.10.0",
+      "file_name": "downloads/fitbit-modular5-lua.bin",
+      "versionCode": 2560
+    },
+    "xmb11": {
+      "version": "0.10.0",
+      "file_name": "downloads/fitbit-modular5-lua.bin",
+      "versionCode": 2560
+    },
+    "xmb11nfc": {
+      "version": "0.10.0",
+      "file_name": "downloads/fitbit-modular5-lua.bin",
+      "versionCode": 2560
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
